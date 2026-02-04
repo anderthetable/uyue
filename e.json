@@ -1,0 +1,30 @@
+{
+  "$schema": "https://cashtokens.org/bcmr-v2.schema.json",
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
+  "latestRevision": "2026-02-04T02:06:21.683Z",
+  "registryIdentity": {
+    "name": "bcmr for uoooo",
+    "description": "self-published bcmr for uoooo"
+  },
+  "identities": {
+    "8a01b4f0deceaa1589fd84f93e0d2bf5e9fb668088f62273f961fd21d7f25942": {
+      "2026-02-04T02:06:21.683Z": {
+        "name": "uoooo",
+        "description": "yyyyy",
+        "token": {
+          "category": "8a01b4f0deceaa1589fd84f93e0d2bf5e9fb668088f62273f961fd21d7f25942",
+          "symbol": "yuy",
+          "decimals": 0
+        },
+        "uris": {
+          "icon": "https://raw.githubusercontent.com/anderthetable/example_bcmr/main/HeroToken.png",
+          "web": ""
+        }
+      }
+    }
+  }
+}
